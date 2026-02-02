@@ -11,7 +11,7 @@ namespace CongoCart.MessageBus
     public class MessageBus : IMessageBus
     {
 
-       private string connectionString = Environment.GetEnvironmentVariable("AzureServiceBus_ConnectionString");
+       private string connectionString = builder.Configuration["ServiceBus:ConnectionString"];
 
         public async Task PublishMessage(object message, string topic_queue_Name)
         {
