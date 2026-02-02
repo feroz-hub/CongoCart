@@ -22,7 +22,6 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\Mango.MessageBus\Mango.MessageBus.csproj" />
+	  <ProjectReference Include="..\CongoCart.MessageBus\CongoCart.MessageBus.csproj" />
 	</ItemGroup>
-
 </Project>
