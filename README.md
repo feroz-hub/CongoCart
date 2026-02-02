@@ -96,6 +96,3 @@ TODO: Add unit and integration tests. No test projects currently exist in the so
 ## License
 
 TODO: Add license information.
-
----
-*Created by Junie.*
