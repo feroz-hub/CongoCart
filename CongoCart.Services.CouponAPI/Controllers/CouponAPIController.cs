@@ -1,4 +1,7 @@
-﻿using AutoMapper;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using AutoMapper;
 using CongoCart.Services.CouponAPI.Data;
 using CongoCart.Services.CouponAPI.Models;
 using CongoCart.Services.CouponAPI.Models.Dto;
